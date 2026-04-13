@@ -1,5 +1,7 @@
-package atividade8;
+// Nome: Sabrina Custódio Brito
+// Matrícula: 1252211621341
 
+package atividade8;
 import java.util.Scanner;
 
 public class calcularIMC {
